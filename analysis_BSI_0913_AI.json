@@ -1,0 +1,30 @@
+{
+  "invoice_id": "BSI-0913-AI",
+  "original_invoice_id": "INV-12345",
+  "vendor": "Beta Systems Inc",
+  "amount": 156.0,
+  "status": "analyzed",
+  "corrections": [
+    {
+      "field": "BIG02",
+      "issue": "Missing invoice number in BIG segment",
+      "original_value": null,
+      "corrected_value": "BSI-0913-AI",
+      "source": "vendor_pattern",
+      "confidence": 0.75,
+      "agent_strategy": "vendor_pattern",
+      "alternatives_considered": 1
+    }
+  ],
+  "correction_summary": "Agent decision: BSI-0913-AI using vendor_pattern",
+  "agent_reasoning": "Selected vendor_pattern with 75% confidence",
+  "confidence_score": 0.75,
+  "decision_factors": [
+    "Selected strategy: vendor_pattern",
+    "Confidence level: 75%",
+    "Selected vendor_pattern with 75% confidence"
+  ],
+  "alternative_solutions": [],
+  "timestamp": "2025-09-13T17:39:37.819152",
+  "processing_time": 8.797645568847656e-05
+}

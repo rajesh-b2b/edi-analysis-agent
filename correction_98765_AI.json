@@ -1,0 +1,20 @@
+{
+  "invoice_id": "98765-AI",
+  "original_invoice_id": "INV-98765",
+  "vendor": "ACME Corporation",
+  "amount": 88.75,
+  "status": "corrected",
+  "corrections": [
+    {
+      "field": "BIG02",
+      "issue": "Missing invoice number in BIG segment",
+      "original_value": null,
+      "corrected_value": "98765-AI",
+      "source": "Generated from REF*IA reference: 98765",
+      "confidence": 0.9
+    }
+  ],
+  "correction_summary": "Generated missing invoice number: 98765-AI",
+  "timestamp": "2025-09-13T17:32:54.961455",
+  "processed_by": "EDI Analysis Agent v1.0"
+}

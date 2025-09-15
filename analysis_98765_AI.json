@@ -1,0 +1,32 @@
+{
+  "invoice_id": "98765-AI",
+  "original_invoice_id": "INV-98765",
+  "vendor": "ACME Corporation",
+  "amount": 88.75,
+  "status": "analyzed",
+  "corrections": [
+    {
+      "field": "BIG02",
+      "issue": "Missing invoice number in BIG segment",
+      "original_value": null,
+      "corrected_value": "98765-AI",
+      "source": "ref_ia_extraction",
+      "confidence": 0.9,
+      "agent_strategy": "ref_ia_extraction",
+      "alternatives_considered": 2
+    }
+  ],
+  "correction_summary": "Agent decision: 98765-AI using ref_ia_extraction",
+  "agent_reasoning": "Selected ref_ia_extraction with 90% confidence",
+  "confidence_score": 0.9,
+  "decision_factors": [
+    "Selected strategy: ref_ia_extraction",
+    "Confidence level: 90%",
+    "Selected ref_ia_extraction with 90% confidence"
+  ],
+  "alternative_solutions": [
+    "vendor_pattern"
+  ],
+  "timestamp": "2025-09-13T17:39:37.819489",
+  "processing_time": 6.818771362304688e-05
+}

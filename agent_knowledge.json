@@ -1,0 +1,20 @@
+{
+  "correction_patterns": {
+    "missing_big02": {
+      "success_rate": 0.5,
+      "preferred_strategies": [
+        "ref_ia_extraction",
+        "vendor_date_pattern"
+      ],
+      "confidence_thresholds": {
+        "high": 0.9,
+        "medium": 0.7,
+        "low": 0.5
+      },
+      "sample_size": 2
+    }
+  },
+  "vendor_preferences": {},
+  "strategy_effectiveness": {},
+  "learned_patterns": []
+}
